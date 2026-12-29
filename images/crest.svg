@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+<g fill="none" stroke="#d0ad70" stroke-linecap="round" stroke-linejoin="round">
+<path d="M50 24 64 29 70 28 69 53Q67 68 50 79 33 68 31 53L30 28 36 29Z" stroke-width="2"/>
+<path d="M50 29 64 33 65 34 64 52Q62 64 50 73 38 64 36 52L35 34Z" stroke-width="1"/>
+<path d="M37 23 34 14 42 19 46 10 50 17 54 10 58 19 66 14 63 23Z M39 26h22" stroke-width="1.7"/>
+<path id="branch" d="M43 83Q15 73 17 36 M19 45l-6-6m7 13-9-5m11 12-11-3m15 10-11-1m16 8-11 1m17 6-10 3 M19 44l4-8m-3 17 6-9m-2 17 6-9m-1 17 5-8m2 15 4-7" stroke-width="1.8"/>
+<use href="#branch" transform="translate(100 0) scale(-1 1)"/>
+<path d="M41 83q9-6 18 0m-14 2 10-5m-10 0 10 5" stroke-width="1.5"/>
+</g>
+<text x="50" y="56" text-anchor="middle" font-family="Georgia,serif" font-size="22" font-weight="bold" fill="#d0ad70">RF</text>
+</svg>
